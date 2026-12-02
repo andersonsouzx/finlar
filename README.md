@@ -2,7 +2,7 @@
 
 Aplicação web desenvolvida em **Python** e **Flask** com persistência em **SQLite**, projetada para auxiliar famílias a organizarem sua renda mensal, definirem tetos de gastos por categoria e acompanharem despesas de forma visual e intuitiva.
 
-> 🌐 **Acesse a demonstração online:** [Acessar o Finlar no PythonAnywhere](SEU_LINK_PYTHONANYWHERE)  
+> 🌐 **Acesse a demonstração online:** [Acessar o Finlar no PythonAnywhere](https://finlar.pythonanywhere.com/)  
 > *Nota: O ambiente hospedado permanecerá ativo durante **30 dias** para avaliação e testes. Cada visitante recebe uma sessão isolada automaticamente, permitindo testar lançamentos e edições sem interferir nos dados de outros usuários.*
 ---
 
@@ -47,7 +47,7 @@ Visão consolidada da renda familiar, despesas comprometidas, saldo restante, li
 ## Estrutura do Projeto
 
 ```text
-orcamento-familiar/
+finlar/
 ├── prints/                 # Capturas de tela utilizadas na documentação
 ├── templates/
 │   ├── landing.html        # Página inicial animada
